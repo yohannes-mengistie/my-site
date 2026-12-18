@@ -2,6 +2,7 @@ export type ProjectCategory = "Web" | "Mobile" | "Backend" | "Product";
 
 export type Project = {
   slug: string;
+  image: string;
   title: string;
   year: string;
   category: ProjectCategory;
@@ -18,6 +19,7 @@ export type Project = {
 export const projects: Project[] = [
   {
     slug: "prompt-share",
+    image: "/uploads/prompt-share.png",
     title: "Prompt-Share",
     year: "2025",
     category: "Web",
@@ -38,6 +40,7 @@ export const projects: Project[] = [
   },
   {
     slug: "erp-system",
+    image: "/uploads/erp.jpg",
     title: "ERP System",
     year: "2025",
     category: "Backend",
@@ -57,6 +60,7 @@ export const projects: Project[] = [
   },
   {
     slug: "liveflow",
+    image: "/uploads/liveflow.jpg",
     title: "LiveFlow",
     year: "2024",
     category: "Product",
@@ -75,6 +79,7 @@ export const projects: Project[] = [
   },
   {
     slug: "ecommerce-app",
+    image: "/uploads/ecommerce-app.jpg",
     title: "E-Commerce App",
     year: "2024",
     category: "Mobile",
@@ -94,6 +99,7 @@ export const projects: Project[] = [
   },
   {
     slug: "sun-farms",
+    image: "/uploads/sun-farms.png",
     title: "Sun Farms",
     year: "2024",
     category: "Web",
@@ -112,6 +118,7 @@ export const projects: Project[] = [
   },
   {
     slug: "portfolio",
+    image: "/uploads/portfolio.png",
     title: "This Portfolio",
     year: "2026",
     category: "Web",
