@@ -59,7 +59,7 @@ export default function Footer() {
           </div>
         </div>
           <p className="flex justify-center items-center text-sm text-muted-foreground">
-            © {year} {site.name}. Designed as a product, not a template.
+            © {year} {site.name} - ALL RIGHTS RESERVED.
           </p>
       </div>
     </footer>
