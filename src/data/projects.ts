@@ -19,7 +19,7 @@ export type Project = {
 export const projects: Project[] = [
   {
     slug: "prompt-share",
-    image: "/uploads/prompt-share.png",
+    image: "/uploads/prompt.png",
     title: "Prompt-Share",
     year: "2025",
     category: "Web",
